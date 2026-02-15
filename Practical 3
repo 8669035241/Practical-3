@@ -1,0 +1,30 @@
+<html>
+<title>Practical-3</title>
+<body bgcolor="lightess purple">
+
+<h1>ANJALI PANDIT</h1>
+<h3>CS25012</h3>
+<ol>
+<li>grapes</li>
+<li>mango</li>
+<li>pineapple<li>
+</ol>
+
+<ul>
+<li>grapes</li>
+<li>mango</li>
+<li>pineapple</li>
+</ul>
+
+<dl>
+<dt> I am telling about SEC A</dt>
+<dd>Smart</dd>
+<dd>Good in study</dd>
+<dd>Hardworking</dd>
+<dd>Creactive</dd>
+</dl>
+<a href="home.html">
+<h4> to goo home page click here </h4>
+</a>
+<img src ="rose.jpg" height="300" width="300">
+</html>
